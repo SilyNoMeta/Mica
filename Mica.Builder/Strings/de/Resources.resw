@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>Apps teilen sich standardmäßig eine Browser-Engine, was pro App rund 250 MB spart. Konten und Daten bleiben in beiden Fällen getrennt. Geben Sie dieser App eine eigene Engine, wenn eine hängende oder abgestürzte App die anderen nicht mitreißen soll. Gilt ab dem nächsten Start, mit abgemeldeter Sitzung.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>Adresse speichern</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Mit Windows starten</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>Zusammen mit der Einstellung darüber startet die App direkt in den Infobereich. Windows führt sie unter Einstellungen › Apps › Autostart, wo Sie sie ebenfalls deaktivieren können.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>Startadresse</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>Wird beim nächsten Öffnen der App verwendet.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>Die Adresse konnte nicht gespeichert werden: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>Adresse gespeichert. Öffnen Sie die App erneut, um sie zu verwenden.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>Aus</value>

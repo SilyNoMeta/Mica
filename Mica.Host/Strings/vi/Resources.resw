@@ -16,6 +16,9 @@
   <data name="FlowDirection" xml:space="preserve">
     <value>LeftToRight</value>
   </data>
+  <data name="ShellAddress" xml:space="preserve">
+    <value>Địa chỉ trang web</value>
+  </data>
   <data name="ShellAlreadyInstalled" xml:space="preserve">
     <value>{0} đã được cài ở đây</value>
   </data>
@@ -72,6 +75,9 @@
   </data>
   <data name="ShellInstallingTitle" xml:space="preserve">
     <value>Đang cài đặt</value>
+  </data>
+  <data name="ShellInvalidAddress" xml:space="preserve">
+    <value>Địa chỉ này không hợp lệ. Ví dụ: gemini.google.com</value>
   </data>
   <data name="ShellNotAnExtensionLink" xml:space="preserve">
     <value>Liên kết này không phải là tiện ích trên Chrome Web Store.</value>

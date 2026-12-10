@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>تتشارك التطبيقات محرك تصفح واحدًا افتراضيًا، ما يوفّر نحو 250 ميغابايت لكل تطبيق. تبقى الحسابات والبيانات منفصلة في الحالتين. امنح هذا التطبيق محركًا خاصًا به إن كنت تفضّل ألا يجرّ تطبيق متجمّد أو منهار البقية معه. يسري من التشغيل التالي، مع جلسة مسجَّل خروجها.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>حفظ العنوان</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>التشغيل مع بدء Windows</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>مع الإعداد أعلاه، يبدأ التطبيق مباشرة في منطقة الإشعارات. ويُدرجه Windows ضمن الإعدادات › التطبيقات › بدء التشغيل، حيث يمكنك تعطيله أيضًا.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>عنوان البدء</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>يُستخدم عند فتح التطبيق في المرة القادمة.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>تعذر حفظ العنوان: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>تم حفظ العنوان. أعد فتح التطبيق لاستخدامه.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>معطّل</value>

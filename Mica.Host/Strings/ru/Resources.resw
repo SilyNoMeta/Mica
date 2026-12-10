@@ -16,6 +16,9 @@
   <data name="FlowDirection" xml:space="preserve">
     <value>LeftToRight</value>
   </data>
+  <data name="ShellAddress" xml:space="preserve">
+    <value>Адрес сайта</value>
+  </data>
   <data name="ShellAlreadyInstalled" xml:space="preserve">
     <value>{0} здесь уже установлено</value>
   </data>
@@ -72,6 +75,9 @@
   </data>
   <data name="ShellInstallingTitle" xml:space="preserve">
     <value>Установка</value>
+  </data>
+  <data name="ShellInvalidAddress" xml:space="preserve">
+    <value>Этот адрес недействителен. Пример: gemini.google.com</value>
   </data>
   <data name="ShellNotAnExtensionLink" xml:space="preserve">
     <value>Эта ссылка не ведёт на расширение из Chrome Web Store.</value>

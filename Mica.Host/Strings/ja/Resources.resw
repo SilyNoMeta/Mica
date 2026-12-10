@@ -16,6 +16,9 @@
   <data name="FlowDirection" xml:space="preserve">
     <value>LeftToRight</value>
   </data>
+  <data name="ShellAddress" xml:space="preserve">
+    <value>サイトのアドレス</value>
+  </data>
   <data name="ShellAlreadyInstalled" xml:space="preserve">
     <value>{0} はこのアプリに導入済みです</value>
   </data>
@@ -72,6 +75,9 @@
   </data>
   <data name="ShellInstallingTitle" xml:space="preserve">
     <value>インストール中</value>
+  </data>
+  <data name="ShellInvalidAddress" xml:space="preserve">
+    <value>このアドレスは正しくありません。例: gemini.google.com</value>
   </data>
   <data name="ShellNotAnExtensionLink" xml:space="preserve">
     <value>このリンクは Chrome ウェブストアの拡張機能ではありません。</value>

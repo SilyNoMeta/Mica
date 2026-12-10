@@ -1,5 +1,11 @@
 # Mica
 
+Dans une app, **Alt** affiche la barre du haut. Modifiez l’adresse puis appuyez sur
+**Entrée** pour naviguer ; **Échap** annule la saisie. Pour changer l’adresse d’ouverture
+d’un raccourci, ouvrez **⋯ › Paramètres › Adresse de démarrage** dans Mica, cliquez sur
+**Enregistrer l’adresse**, puis rouvrez l’app. Son profil, ses connexions, son nom et son
+icône sont conservés.
+
 Pour personnaliser une icône, ouvrez le menu **⋯ › Changer l’icône…** de l’app et
 choisissez une image PNG, ICO, JPEG ou BMP. Mica en conserve une copie : vous pouvez
 ensuite déplacer ou supprimer l’original. Redémarrez une app ouverte pour actualiser

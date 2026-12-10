@@ -530,6 +530,7 @@ public sealed partial class MainWindow : Window
 
         var dialog = new AppSettingsDialog(config) { XamlRoot = Content.XamlRoot };
         await ShowDialogAsync(dialog);
+        await RefreshAsync();
     }
 
     private async void OnRemoveAppClick(object sender, RoutedEventArgs e)

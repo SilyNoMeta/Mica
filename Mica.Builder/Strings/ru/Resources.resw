@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>По умолчанию приложения используют один браузерный движок — это экономит около 250 МБ на каждом. Учётные записи и данные в любом случае остаются раздельными. Отдайте этому приложению отдельный движок, если не хотите, чтобы зависшее или упавшее приложение утянуло за собой остальные. Вступит в силу при следующем запуске, с выходом из аккаунта.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>Сохранить адрес</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Запускать вместе с Windows</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>Вместе с настройкой выше приложение запускается сразу в область уведомлений. Windows показывает его в «Параметры › Приложения › Автозагрузка», где его тоже можно отключить.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>Начальный адрес</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>Используется при следующем запуске приложения.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>Не удалось сохранить адрес: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>Адрес сохранён. Откройте приложение заново.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>Выкл.</value>

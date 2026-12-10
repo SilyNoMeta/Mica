@@ -2,6 +2,35 @@
   "_comment": "Strings shown by a generated app's window. Compiled into Mica.Host by tools/Generate-Resources.ps1. Add a language by adding its tag to every entry.",
   "_languages": ["en", "fr", "es", "pt-BR", "de", "it", "ru", "zh-Hans", "ja", "ko", "vi", "ar"],
 
+  "ShellAddress": {
+    "en": "Site address",
+    "fr": "Adresse du site",
+    "es": "Dirección del sitio",
+    "pt-BR": "Endereço do site",
+    "de": "Adresse der Website",
+    "it": "Indirizzo del sito",
+    "ru": "Адрес сайта",
+    "zh-Hans": "网站地址",
+    "ja": "サイトのアドレス",
+    "ko": "사이트 주소",
+    "vi": "Địa chỉ trang web",
+    "ar": "عنوان الموقع"
+  },
+  "ShellInvalidAddress": {
+    "en": "That address is not valid. Example: gemini.google.com",
+    "fr": "Cette adresse n'est pas valide. Exemple : gemini.google.com",
+    "es": "Esa dirección no es válida. Ejemplo: gemini.google.com",
+    "pt-BR": "Esse endereço não é válido. Exemplo: gemini.google.com",
+    "de": "Diese Adresse ist ungültig. Beispiel: gemini.google.com",
+    "it": "Questo indirizzo non è valido. Esempio: gemini.google.com",
+    "ru": "Этот адрес недействителен. Пример: gemini.google.com",
+    "zh-Hans": "该地址无效。例如：gemini.google.com",
+    "ja": "このアドレスは正しくありません。例: gemini.google.com",
+    "ko": "주소가 올바르지 않습니다. 예: gemini.google.com",
+    "vi": "Địa chỉ này không hợp lệ. Ví dụ: gemini.google.com",
+    "ar": "هذا العنوان غير صالح. مثال: gemini.google.com"
+  },
+
   "FlowDirection": {
     "_note": "LeftToRight or RightToLeft. Applied to the window's root element at startup.",
     "en": "LeftToRight", "fr": "LeftToRight", "es": "LeftToRight", "pt-BR": "LeftToRight",

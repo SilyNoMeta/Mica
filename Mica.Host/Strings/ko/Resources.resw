@@ -16,6 +16,9 @@
   <data name="FlowDirection" xml:space="preserve">
     <value>LeftToRight</value>
   </data>
+  <data name="ShellAddress" xml:space="preserve">
+    <value>사이트 주소</value>
+  </data>
   <data name="ShellAlreadyInstalled" xml:space="preserve">
     <value>{0}은(는) 이미 설치되어 있습니다</value>
   </data>
@@ -72,6 +75,9 @@
   </data>
   <data name="ShellInstallingTitle" xml:space="preserve">
     <value>설치 중</value>
+  </data>
+  <data name="ShellInvalidAddress" xml:space="preserve">
+    <value>주소가 올바르지 않습니다. 예: gemini.google.com</value>
   </data>
   <data name="ShellNotAnExtensionLink" xml:space="preserve">
     <value>이 링크는 Chrome 웹 스토어의 확장 프로그램이 아닙니다.</value>

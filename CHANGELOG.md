@@ -5,6 +5,25 @@ matching the tag into the release body, and Mica displays the part written in th
 language. Keep both `### en` and `### fr` for every version — English is what Mica falls back to
 when it has no section for the current language.
 
+## 1.1.4
+
+### en
+- Press Alt to reveal the toolbar, edit the address and press Enter to navigate inside the app.
+  The address follows page changes; Escape cancels an edit. Invalid addresses show an error.
+- Change an app's start address in Mica from ⋯ › Settings, then Save address. The new address
+  is used when the app is reopened. Its profile, sessions, name and icon stay in place.
+- Changing the start address updates the site's default in-app domains while retaining custom
+  host rules and settings changed by an app that is already running.
+
+### fr
+- Appuyez sur Alt pour afficher la barre, modifiez l’adresse puis appuyez sur Entrée pour
+  naviguer dans l’app. L’adresse suit les changements de page ; Échap annule la saisie.
+  Une adresse invalide affiche une erreur.
+- Changez l’adresse de démarrage depuis Mica, dans ⋯ › Paramètres, puis Enregistrer l’adresse.
+  Elle sera utilisée à la prochaine ouverture. Le profil, les sessions, le nom et l’icône sont conservés.
+- Le changement d’adresse adapte les domaines de navigation du site en conservant les règles
+  personnalisées et les réglages modifiés par une app déjà ouverte.
+
 ## 1.1.3
 
 ### en

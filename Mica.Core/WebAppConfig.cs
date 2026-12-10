@@ -112,6 +112,19 @@ public sealed class WebAppConfig
     public void Save(string path) =>
         File.WriteAllText(path, JsonSerializer.Serialize(this, SerializerOptions));
 
+    /// <summary>Changes the start address and replaces the previous site's default host rules.</summary>
+    public void ChangeStartAddress(Uri address)
+    {
+        if (!address.IsAbsoluteUri || address.Scheme is not ("http" or "https")
+            || string.IsNullOrEmpty(address.Host))
+            throw new ArgumentException("Expected an HTTP or HTTPS address.", nameof(address));
+
+        var oldDefaults = Sites.HostRules.ForUrl(StartUri);
+        AllowedHosts = [.. AllowedHosts.Except(oldDefaults, StringComparer.OrdinalIgnoreCase)
+            .Concat(Sites.HostRules.ForUrl(address)).Distinct(StringComparer.OrdinalIgnoreCase)];
+        StartUrl = address.AbsoluteUri;
+    }
+
     /// <summary>
     /// Changes only the settings a caller owns, on top of whatever is on disk now.
     /// <para>

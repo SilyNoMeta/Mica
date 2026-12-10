@@ -7,10 +7,10 @@
 ;
 ; Build:
 ;   powershell -ExecutionPolicy Bypass -File installer\Publish.ps1
-;   iscc installer\Mica.iss /DAppVersion=1.1.3
+;   iscc installer\Mica.iss /DAppVersion=1.1.4
 
 #ifndef AppVersion
-  #define AppVersion "1.1.3"
+  #define AppVersion "1.1.4"
 #endif
 
 #ifndef Architecture

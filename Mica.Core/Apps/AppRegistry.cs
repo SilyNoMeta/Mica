@@ -276,7 +276,21 @@ public static class AppRegistry
         return missing;
     }
 
-    /// <summary>Re-reads the site's icon and name for an existing app.</summary>
+    /// <summary>Updates the start address while retaining explicitly added host rules.</summary>
+    public static void ChangeStartUrl(WebAppConfig config, Uri address)
+    {
+        WebAppConfig.Update(MicaPaths.ConfigFile(config.Slug), saved =>
+        {
+            saved.ChangeStartAddress(address);
+        });
+        var updated = WebAppConfig.Load(MicaPaths.ConfigFile(config.Slug));
+        config.StartUrl = updated.StartUrl;
+        config.AllowedHosts = updated.AllowedHosts;
+        CreateShortcut(config);
+        WriteUninstallEntry(config);
+    }
+
+    /// <summary>Re-reads the site's icon for an existing app.</summary>
     public static async Task RefreshAsync(WebAppConfig config, CancellationToken cancellationToken = default)
     {
         var metadata = await SiteInspector.InspectAsync(config.StartUri, cancellationToken);
