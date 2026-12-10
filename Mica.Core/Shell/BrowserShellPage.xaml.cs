@@ -33,6 +33,7 @@ public sealed partial class BrowserShellPage : UserControl
     private bool _installing;
     private bool _started;
     private bool _lowMemoryRequested;
+    private readonly HashSet<string> _navigationHosts = new(StringComparer.OrdinalIgnoreCase);
 
     public BrowserShellPage()
     {
@@ -44,6 +45,7 @@ public sealed partial class BrowserShellPage : UserControl
     public void Configure(WebAppConfig config)
     {
         _config = config;
+        AddressBox.Text = config.StartUrl;
         PinButton.IsChecked = config.ToolbarPinned;
         Toolbar.Visibility = config.ToolbarPinned ? Visibility.Visible : Visibility.Collapsed;
 
@@ -70,6 +72,10 @@ public sealed partial class BrowserShellPage : UserControl
         ToolTipService.SetToolTip(HomeButton, Strings.Get("ShellHome"));
         ToolTipService.SetToolTip(PinButton, Strings.Get("ShellPinToolbar"));
         ToolTipService.SetToolTip(SettingsButton, Strings.Get("ShellSettings"));
+        AddressBox.PlaceholderText = Strings.Get("ShellAddress");
+        AddressError.Message = Strings.Get("ShellInvalidAddress");
+        Microsoft.UI.Xaml.Automation.AutomationProperties.SetName(AddressBox, Strings.Get("ShellAddress"));
+        ToolTipService.SetToolTip(AddressBox, Strings.Get("ShellAddress"));
 
         ZoomHeading.Text = Strings.Get("ShellZoom");
         ToolTipService.SetToolTip(ZoomOutButton, Strings.Get("ShellZoomOut"));
@@ -300,7 +306,11 @@ public sealed partial class BrowserShellPage : UserControl
         // The Chrome Web Store is a single-page app: moving between extensions never
         // completes a navigation, so watching NavigationCompleted alone left the
         // prompt showing the extension the user had arrived on, until a reload.
-        webView.SourceChanged += (_, _) => UpdateExtensionPrompt();
+        webView.SourceChanged += (_, _) =>
+        {
+            UpdateExtensionPrompt();
+            if (AddressBox.FocusState == FocusState.Unfocused) UpdateAddress();
+        };
         webView.DocumentTitleChanged += (_, _) => UpdateExtensionPrompt();
     }
 
@@ -531,6 +541,7 @@ public sealed partial class BrowserShellPage : UserControl
         // site's own flow: sending those to the system browser would strand the
         // session outside the app.
         var staysInApp = _config.IsAllowedHost(uri.Host)
+            || IsNavigationHost(uri.Host)
             || e.IsRedirected
             || !e.IsUserInitiated
             || HostRules.LooksLikeSignIn(uri);
@@ -556,7 +567,7 @@ public sealed partial class BrowserShellPage : UserControl
             return;
         }
 
-        if (_config.IsAllowedHost(uri.Host) || uri.Scheme == "chrome-extension")
+        if (_config.IsAllowedHost(uri.Host) || IsNavigationHost(uri.Host) || uri.Scheme == "chrome-extension")
         {
             _core?.Navigate(e.Uri);
         }
@@ -601,6 +612,42 @@ public sealed partial class BrowserShellPage : UserControl
     private void OnReloadClick(object sender, RoutedEventArgs e) => _core?.Reload();
 
     private void OnHomeClick(object sender, RoutedEventArgs e) => _core?.Navigate(_config.StartUrl);
+
+    private bool IsNavigationHost(string host) => _navigationHosts.Any(allowed =>
+        host.Equals(allowed, StringComparison.OrdinalIgnoreCase)
+        || host.EndsWith("." + allowed, StringComparison.OrdinalIgnoreCase));
+
+    private void UpdateAddress() => AddressBox.Text = _core?.Source ?? _config.StartUrl;
+
+    private void OnAddressLostFocus(object sender, RoutedEventArgs e) => UpdateAddress();
+
+    private void OnAddressKeyDown(object sender, Microsoft.UI.Xaml.Input.KeyRoutedEventArgs e)
+    {
+        if (e.Key == Windows.System.VirtualKey.Escape)
+        {
+            e.Handled = true;
+            AddressError.IsOpen = false;
+            UpdateAddress();
+            Browser.Focus(FocusState.Programmatic);
+        }
+        else if (e.Key == Windows.System.VirtualKey.Enter)
+        {
+            e.Handled = true;
+            if (_core is null) return;
+            if (!WebAddress.TryParse(AddressBox.Text, out var address))
+            {
+                AddressError.IsOpen = true;
+                AddressBox.SelectAll();
+                return;
+            }
+
+            _navigationHosts.UnionWith(HostRules.ForUrl(address));
+            AddressError.IsOpen = false;
+            ToolTipService.SetToolTip(AddressBox, Strings.Get("ShellAddress"));
+            _core.Navigate(address.AbsoluteUri);
+            Browser.Focus(FocusState.Programmatic);
+        }
+    }
 
     // ---- Zoom ----------------------------------------------------------------
 

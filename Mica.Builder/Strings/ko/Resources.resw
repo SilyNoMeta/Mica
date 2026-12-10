@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>앱은 기본적으로 브라우저 엔진 하나를 공유하며, 앱당 약 250MB를 절약합니다. 어느 쪽이든 계정과 데이터는 서로 분리된 상태로 유지됩니다. 멈추거나 다운된 앱이 다른 앱까지 끌고 내려가지 않게 하려면 이 앱에 전용 엔진을 주세요. 다음 실행부터 적용되며, 로그인은 다시 해야 합니다.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>주소 저장</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Windows 시작 시 실행</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>위 설정과 함께 사용하면 앱이 곧바로 알림 영역에서 시작됩니다. Windows는 설정 › 앱 › 시작 프로그램에 표시하며 거기서도 끌 수 있습니다.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>시작 주소</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>다음에 앱을 열 때 사용됩니다.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>주소를 저장할 수 없습니다: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>주소가 저장되었습니다. 앱을 다시 열면 적용됩니다.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>끔</value>

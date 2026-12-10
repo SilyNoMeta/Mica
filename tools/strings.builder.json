@@ -2,6 +2,71 @@
   "_comment": "Strings shown by the Mica window itself. Compiled into Mica.Builder by tools/Generate-Resources.ps1. Every string is assigned from code, so keys carry no XAML property suffix.",
   "_languages": ["en", "fr", "es", "pt-BR", "de", "it", "ru", "zh-Hans", "ja", "ko", "vi", "ar"],
 
+  "SettingsStartUrl": {
+    "en": "Start address",
+    "fr": "Adresse de démarrage",
+    "es": "Dirección de inicio",
+    "pt-BR": "Endereço inicial",
+    "de": "Startadresse",
+    "it": "Indirizzo iniziale",
+    "ru": "Начальный адрес",
+    "zh-Hans": "启动地址",
+    "ja": "起動時のアドレス",
+    "ko": "시작 주소",
+    "vi": "Địa chỉ khởi động",
+    "ar": "عنوان البدء"
+  },
+  "SettingsSaveUrl": {
+    "en": "Save address",
+    "fr": "Enregistrer l’adresse",
+    "es": "Guardar dirección",
+    "pt-BR": "Salvar endereço",
+    "de": "Adresse speichern",
+    "it": "Salva indirizzo",
+    "ru": "Сохранить адрес",
+    "zh-Hans": "保存地址",
+    "ja": "アドレスを保存",
+    "ko": "주소 저장",
+    "vi": "Lưu địa chỉ",
+    "ar": "حفظ العنوان"
+  },
+  "SettingsStartUrlHint": {
+    "en": "Used the next time this app opens.",
+    "fr": "Utilisée à la prochaine ouverture de l’app.",
+    "es": "Se usa la próxima vez que se abra la app.",
+    "pt-BR": "Usado na próxima abertura do app.",
+    "de": "Wird beim nächsten Öffnen der App verwendet.",
+    "it": "Usato alla prossima apertura dell’app.",
+    "ru": "Используется при следующем запуске приложения.",
+    "zh-Hans": "下次打开应用时使用。",
+    "ja": "次回アプリを開くときに使用します。",
+    "ko": "다음에 앱을 열 때 사용됩니다.",
+    "vi": "Được dùng khi mở ứng dụng lần sau.",
+    "ar": "يُستخدم عند فتح التطبيق في المرة القادمة."
+  },
+  "SettingsUrlSaved": {
+    "en": "Address saved. Reopen the app to use it.",
+    "fr": "Adresse enregistrée. Rouvrez l’app pour l’utiliser.",
+    "es": "Dirección guardada. Vuelve a abrir la app para usarla.",
+    "pt-BR": "Endereço salvo. Reabra o app para usá-lo.",
+    "de": "Adresse gespeichert. Öffnen Sie die App erneut, um sie zu verwenden.",
+    "it": "Indirizzo salvato. Riapri l’app per usarlo.",
+    "ru": "Адрес сохранён. Откройте приложение заново.",
+    "zh-Hans": "地址已保存。重新打开应用即可使用。",
+    "ja": "アドレスを保存しました。アプリを開き直すと適用されます。",
+    "ko": "주소가 저장되었습니다. 앱을 다시 열면 적용됩니다.",
+    "vi": "Đã lưu địa chỉ. Mở lại ứng dụng để sử dụng.",
+    "ar": "تم حفظ العنوان. أعد فتح التطبيق لاستخدامه."
+  },
+
+  "SettingsUrlFailed": {
+    "en": "Could not save the address: {0}", "fr": "Impossible d’enregistrer l’adresse : {0}",
+    "es": "No se pudo guardar la dirección: {0}", "pt-BR": "Não foi possível salvar o endereço: {0}",
+    "de": "Die Adresse konnte nicht gespeichert werden: {0}", "it": "Impossibile salvare l’indirizzo: {0}",
+    "ru": "Не удалось сохранить адрес: {0}", "zh-Hans": "无法保存地址：{0}",
+    "ja": "アドレスを保存できませんでした: {0}", "ko": "주소를 저장할 수 없습니다: {0}",
+    "vi": "Không thể lưu địa chỉ: {0}", "ar": "تعذر حفظ العنوان: {0}"
+  },
   "FlowDirection": {
     "_note": "LeftToRight or RightToLeft. Applied to the window's root element at startup.",
     "en": "LeftToRight", "fr": "LeftToRight", "es": "LeftToRight", "pt-BR": "LeftToRight",

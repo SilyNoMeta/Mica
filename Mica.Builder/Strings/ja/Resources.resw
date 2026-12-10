@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>アプリは既定でブラウザーエンジンを共有し、1 つあたり約 250 MB を節約します。アカウントとデータはどちらの場合も別々のままです。フリーズやクラッシュしたアプリに他を巻き込ませたくない場合は、このアプリに専用のエンジンを与えてください。次回の起動から有効になり、ログインし直しが必要です。</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>アドレスを保存</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Windows の起動時に開く</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>上の設定と組み合わせると、アプリは通知領域に直接起動します。Windows は [設定] › [アプリ] › [スタートアップ] に表示し、そこでも無効にできます。</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>起動時のアドレス</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>次回アプリを開くときに使用します。</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>アドレスを保存できませんでした: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>アドレスを保存しました。アプリを開き直すと適用されます。</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>オフ</value>

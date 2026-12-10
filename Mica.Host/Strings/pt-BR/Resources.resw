@@ -16,6 +16,9 @@
   <data name="FlowDirection" xml:space="preserve">
     <value>LeftToRight</value>
   </data>
+  <data name="ShellAddress" xml:space="preserve">
+    <value>Endereço do site</value>
+  </data>
   <data name="ShellAlreadyInstalled" xml:space="preserve">
     <value>{0} já está instalada aqui</value>
   </data>
@@ -72,6 +75,9 @@
   </data>
   <data name="ShellInstallingTitle" xml:space="preserve">
     <value>Instalando</value>
+  </data>
+  <data name="ShellInvalidAddress" xml:space="preserve">
+    <value>Esse endereço não é válido. Exemplo: gemini.google.com</value>
   </data>
   <data name="ShellNotAnExtensionLink" xml:space="preserve">
     <value>Esse link não corresponde a uma extensão da Chrome Web Store.</value>

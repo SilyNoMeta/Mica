@@ -40,7 +40,12 @@
             BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
             BorderThickness="0,0,0,1"
             Visibility="Collapsed">
-            <Grid>
+            <Grid ColumnSpacing="8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
                 <StackPanel Orientation="Horizontal" Spacing="2">
                     <Button
                         x:Name="BackButton"
@@ -77,7 +82,18 @@
                     </Button>
                 </StackPanel>
 
+                <TextBox
+                    x:Name="AddressBox"
+                    Grid.Column="1"
+                    MinWidth="80"
+                    VerticalAlignment="Center"
+                    FlowDirection="LeftToRight"
+                    InputScope="Url"
+                    KeyDown="OnAddressKeyDown"
+                    LostFocus="OnAddressLostFocus" />
+
                 <StackPanel
+                    Grid.Column="2"
                     HorizontalAlignment="Right"
                     Orientation="Horizontal"
                     Spacing="2">
@@ -229,6 +245,7 @@
         </Border>
 
         <StackPanel Grid.Row="1">
+            <InfoBar x:Name="AddressError" Severity="Error" IsOpen="False" IsClosable="True" />
             <!--  Surfaces extension installs, which happen outside the settings flyout too.  -->
             <InfoBar
                 x:Name="ExtensionPrompt"

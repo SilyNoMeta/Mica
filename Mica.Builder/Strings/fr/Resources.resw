@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>Les apps se partagent un moteur de navigation par défaut, ce qui économise environ 250 Mo chacune. Leurs comptes et leurs données restent séparés dans les deux cas. Donnez à celle-ci son propre moteur si vous préférez qu&apos;une app figée ou plantée n&apos;entraîne pas les autres. Prend effet au prochain démarrage, sur une session déconnectée.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>Enregistrer l’adresse</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Lancer au démarrage de Windows</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>Combiné au réglage ci-dessus, l&apos;app démarre directement dans la zone de notification. Windows la liste dans Paramètres › Applications › Démarrage, où vous pouvez aussi la désactiver.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>Adresse de démarrage</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>Utilisée à la prochaine ouverture de l’app.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>Impossible d’enregistrer l’adresse : {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>Adresse enregistrée. Rouvrez l’app pour l’utiliser.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>Désactivé</value>

@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>Theo mặc định, các ứng dụng dùng chung một bộ máy trình duyệt, tiết kiệm khoảng 250 MB mỗi ứng dụng. Tài khoản và dữ liệu vẫn tách biệt trong cả hai trường hợp. Hãy cấp cho ứng dụng này bộ máy riêng nếu bạn không muốn một ứng dụng bị treo hay lỗi kéo theo những ứng dụng khác. Có hiệu lực từ lần khởi động sau, với phiên đã đăng xuất.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>Lưu địa chỉ</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Khởi động cùng Windows</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>Kết hợp với tùy chọn ở trên, ứng dụng khởi động thẳng vào khay thông báo. Windows liệt kê nó trong Cài đặt › Ứng dụng › Khởi động, nơi bạn cũng có thể tắt.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>Địa chỉ khởi động</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>Được dùng khi mở ứng dụng lần sau.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>Không thể lưu địa chỉ: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>Đã lưu địa chỉ. Mở lại ứng dụng để sử dụng.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>Tắt</value>

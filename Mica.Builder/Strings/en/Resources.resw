@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>Apps share one browser engine by default, which saves around 250 MB each. Their accounts and data stay separate either way. Give this one its own engine if you would rather a frozen or crashed app not take the others down with it. Applies next time it starts, from a signed-out session.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>Save address</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Start with Windows</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>Combined with the setting above, the app starts straight into the notification area. Windows lists it under Settings › Apps › Startup, where you can turn it off too.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>Start address</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>Used the next time this app opens.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>Could not save the address: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>Address saved. Reopen the app to use it.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>Off</value>

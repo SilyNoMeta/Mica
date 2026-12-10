@@ -37,6 +37,11 @@ extensions. Press <kbd>Alt</kbd> when you need the toolbar, pin it if you want i
 
 ## Moving apps to another machine
 
+Press **Alt** inside an app to reveal its toolbar. Edit the address and press **Enter** to
+navigate; **Escape** cancels the edit. To change where a shortcut opens, use Mica's
+**⋯ › Settings › Start address**, then **Save address** and reopen the app. Its profile,
+signed-in sessions, name and icon are kept.
+
 To choose your own icon, open an app's **⋯ › Change icon…** menu and select a PNG,
 ICO, JPEG or BMP image. Mica copies it into the app, so the original file can be moved
 or deleted afterwards. Restart an open app to update its window and tray icon.

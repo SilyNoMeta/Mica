@@ -3,6 +3,7 @@ using Microsoft.UI.Xaml.Controls;
 using Mica.Core;
 using Mica.Core.Apps;
 using Mica.Core.Localization;
+using Mica.Core.Sites;
 
 namespace Mica.Builder;
 
@@ -24,6 +25,7 @@ public sealed partial class AppSettingsDialog : ContentDialog
 
         FlowDirection = Strings.FlowDirection;
         ApplyStrings();
+        StartUrlBox.Text = config.StartUrl;
 
         BackgroundToggle.IsOn = config.RunInBackground;
         DedicatedToggle.IsOn = config.DedicatedEngine;
@@ -39,6 +41,9 @@ public sealed partial class AppSettingsDialog : ContentDialog
     {
         Title = Strings.Format("AppSettingsTitle", _config.Name);
         PrimaryButtonText = Strings.Get("Done");
+        StartUrlBox.Header = Strings.Get("SettingsStartUrl");
+        StartUrlHint.Text = Strings.Get("SettingsStartUrlHint");
+        SaveUrlButton.Content = Strings.Get("SettingsSaveUrl");
 
         BackgroundToggle.Header = Strings.Get("SettingsBackground");
         BackgroundToggle.OnContent = Strings.Get("SwitchOn");
@@ -90,5 +95,32 @@ public sealed partial class AppSettingsDialog : ContentDialog
         Save();
     }
 
-    private void Save() => _config.Save(MicaPaths.ConfigFile(_config.Slug));
+    private void OnSaveUrlClick(object sender, RoutedEventArgs e)
+    {
+        if (!WebAddress.TryParse(StartUrlBox.Text, out var address))
+        {
+            UrlStatus.Text = Strings.Get("DialogInvalidUrl");
+        }
+        else
+        {
+            try
+            {
+                AppRegistry.ChangeStartUrl(_config, address);
+                StartUrlBox.Text = _config.StartUrl;
+                UrlStatus.Text = Strings.Get("SettingsUrlSaved");
+            }
+            catch (Exception ex)
+            {
+                UrlStatus.Text = Strings.Format("SettingsUrlFailed", ex.Message);
+            }
+        }
+        UrlStatus.Visibility = Visibility.Visible;
+    }
+
+    private void Save() => WebAppConfig.Update(MicaPaths.ConfigFile(_config.Slug), saved =>
+    {
+        saved.RunInBackground = _config.RunInBackground;
+        saved.StartWithWindows = _config.StartWithWindows;
+        saved.DedicatedEngine = _config.DedicatedEngine;
+    });
 }

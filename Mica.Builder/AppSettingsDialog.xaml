@@ -27,6 +27,14 @@
             Padding="0,0,4,0"
             Spacing="16">
 
+            <StackPanel Spacing="8">
+                <TextBox x:Name="StartUrlBox" FlowDirection="LeftToRight" InputScope="Url" />
+                <TextBlock x:Name="StartUrlHint" TextWrapping="Wrap" Opacity="0.7"
+                           Style="{StaticResource CaptionTextBlockStyle}" />
+                <Button x:Name="SaveUrlButton" Click="OnSaveUrlClick" />
+                <TextBlock x:Name="UrlStatus" TextWrapping="Wrap" Visibility="Collapsed" />
+            </StackPanel>
+
             <StackPanel Spacing="4">
                 <ToggleSwitch x:Name="BackgroundToggle" Toggled="OnBackgroundToggled" />
                 <TextBlock

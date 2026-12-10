@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>应用默认共用一个浏览器引擎，每个应用因此节省约 250 MB。无论哪种方式，账号和数据都是各自独立的。如果你希望某个应用卡死或崩溃时不连累其他应用，就给它单独分配一个引擎。下次启动时生效，届时需重新登录。</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>保存地址</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>开机时启动</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>与上面的选项配合，应用会直接启动到通知区域。Windows 会在“设置 › 应用 › 启动”中列出它，你也可以在那里关闭。</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>启动地址</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>下次打开应用时使用。</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>无法保存地址：{0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>地址已保存。重新打开应用即可使用。</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>关</value>

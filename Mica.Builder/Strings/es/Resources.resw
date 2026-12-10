@@ -232,11 +232,26 @@
   <data name="SettingsDedicatedHint" xml:space="preserve">
     <value>Las apps comparten un motor de navegación de forma predeterminada, lo que ahorra unos 250 MB por app. Sus cuentas y datos siguen separados en ambos casos. Dale a esta su propio motor si prefieres que una app bloqueada o caída no arrastre a las demás. Se aplica al próximo inicio, con la sesión cerrada.</value>
   </data>
+  <data name="SettingsSaveUrl" xml:space="preserve">
+    <value>Guardar dirección</value>
+  </data>
   <data name="SettingsStartup" xml:space="preserve">
     <value>Iniciar con Windows</value>
   </data>
   <data name="SettingsStartupHint" xml:space="preserve">
     <value>Junto con el ajuste anterior, la app arranca directamente en el área de notificación. Windows la muestra en Configuración › Aplicaciones › Inicio, donde también puedes desactivarla.</value>
+  </data>
+  <data name="SettingsStartUrl" xml:space="preserve">
+    <value>Dirección de inicio</value>
+  </data>
+  <data name="SettingsStartUrlHint" xml:space="preserve">
+    <value>Se usa la próxima vez que se abra la app.</value>
+  </data>
+  <data name="SettingsUrlFailed" xml:space="preserve">
+    <value>No se pudo guardar la dirección: {0}</value>
+  </data>
+  <data name="SettingsUrlSaved" xml:space="preserve">
+    <value>Dirección guardada. Vuelve a abrir la app para usarla.</value>
   </data>
   <data name="SwitchOff" xml:space="preserve">
     <value>Desactivado</value>
